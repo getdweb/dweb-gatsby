@@ -50,3 +50,7 @@
   color: '#8438af'
   link: https://dweb.sutty.nl
   city_image_url: /images/DWeb-sudaka-node-cover.png
+- title: Tokyo
+  color: '#199332'
+  link: https://luma.com/dweb-tokyo
+  city_image_url: /images/DWeb-Node-Tokyo-C.png
