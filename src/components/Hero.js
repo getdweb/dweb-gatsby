@@ -114,10 +114,10 @@ export default function Hero() {
         <a
           className="hero__announcement"
           target="_blank"
-          href="https://dwebcamp.org/tickets/"
+          href="https://dwebcamp.org/videos/"
           dangerouslySetInnerHTML={{
             __html:
-              'DWeb Camp is back July 8-12, 2026 near Berlin. Tickets are now available!',
+              'DWeb Camp has passed, but you can now watch recorded videos of sessions!',
           }}
           rel="noreferrer"
         />
@@ -152,7 +152,7 @@ export default function Hero() {
             onClick={videoPauseBtnClick}
           />
           <div className="hero__video-caption marquee">
-            <span ref={marqueeEl}>Fireside chat with Brewster Kahle</span>
+            <span ref={marqueeEl}>Decentralization Trade Offs in AT Protocol and ActivityPub</span>
           </div>
         </div>
         <div className="hero__quotes">
