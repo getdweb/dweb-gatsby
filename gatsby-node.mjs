@@ -14,6 +14,13 @@ const DATA_ARR = []
 let originalIndexContent
 
 let onPreBootstrap = async () => {
+  // cloning only serves the path relativizing in onPostBuild, which runs on
+  // build alone; skip it in develop so edits to the original files hot reload
+  if (process.env.NODE_ENV !== 'production') {
+    console.log(chalk.blue('info ') + 'skipping index clone outside of build')
+    return
+  }
+
   // clone contents of data folder
   const data_list = fs.readdirSync('./src/data')
   data_list.forEach((data_file) => {
