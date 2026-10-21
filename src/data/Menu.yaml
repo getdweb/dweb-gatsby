@@ -23,6 +23,9 @@
     - title: DWeb Camp
       url: https://dwebcamp.org/
       object_id: '1182'
+    - title: Videos
+      url: https://dwebcamp.org/videos/
+      object_id: '0001'
     - title: Webinars
       url: /dweb-webinar-series/
       object_id: '1181'
