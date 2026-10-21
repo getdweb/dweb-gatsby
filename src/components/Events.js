@@ -1641,6 +1641,7 @@ export default function Events() {
           </div>
         </div>
       </div>
+      {/* Camp promo, hidden while there is no upcoming camp
       <div className="building-block building-block--fit-bg-image">
         <div
           className="building-block__right"
@@ -1664,7 +1665,7 @@ export default function Events() {
             </div>
           </div>
         </div>
-      </div>
+      </div> */}
     </div>
   )
 }
