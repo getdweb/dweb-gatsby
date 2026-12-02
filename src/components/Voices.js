@@ -37,6 +37,23 @@ export default function Voices() {
 			"nodes": [
 				{
 					"acf": {
+						"author": "Ira Nezhynska",
+						"date": "#1 December 2026",
+						"intro": "Did you notice that DWeb Camp gets a new look and feel every year? Would you like to see what it takes to turn the new theme into a new identity? Our creative director Ira Nezhynska has just published a visual story of what happened, from the moment our team chose 'Root Systems' as this year's theme, through the first public announcement, to the bar design, swag and maps you all got at registration.",
+						"link": "https://nezhynska.com/work/dweb-camp-2026",
+						"voice_category": {
+							"term_id": 11,
+							"name": "Analysis"
+						},
+						"thumbnail_type": "image",
+						"image_url": null,
+						"image": null
+					},
+					"title": "Forests, roots and sunlight in the DWeb Camp 2026 event identity",
+					"wordpress_id": 1336
+				},
+				{
+					"acf": {
 						"author": "Tommi Marmo",
 						"date": "#5 July 2026",
 						"intro": "Looking back, DWeb Camp 2026 would have been impossible without the help we got from the incredible humans of DoD. They welcomed us with open arms, and now, we want to introduce them to you before you can meet them all at Camp.",
