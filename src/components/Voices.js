@@ -37,6 +37,23 @@ export default function Voices() {
 			"nodes": [
 				{
 					"acf": {
+						"author": "Kari Paul",
+						"date": "#3 December 2026",
+						"intro": "On Wednesday, December 2, DWeb gathered some key figures from the open source world to consider a novel solution: a new nonprofit from cyber security specialist and open source contributor Raymond Cheng with a mission to improve open-source supply-chain security. Joining him was the open source maintainer, Schlueter; Brian Behlendorf, a free and open software pioneer and co-founder of the Apache Software Foundation; and Peter Wang, co-founder and Chief AI & Innovation Officer at Anaconda, a company that delivers open source Python packages to millions of people.",
+						"link": "https://getdweb.net/beyond-private-protection",
+						"voice_category": {
+							"term_id": 9,
+							"name": "Flashback"
+						},
+						"thumbnail_type": "image",
+						"image_url": null,
+						"image": null
+					},
+					"title": "Beyond Private Protection: A New Vision for Open Source Security",
+					"wordpress_id": 1337
+				},
+				{
+					"acf": {
 						"author": "Ira Nezhynska",
 						"date": "#1 December 2026",
 						"intro": "Did you notice that DWeb Camp gets a new look and feel every year? Would you like to see what it takes to turn the new theme into a new identity? Our creative director Ira Nezhynska has just published a visual story of what happened, from the moment our team chose 'Root Systems' as this year's theme, through the first public announcement, to the bar design, swag and maps you all got at registration.",
