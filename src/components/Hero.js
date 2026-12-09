@@ -114,10 +114,10 @@ export default function Hero() {
         <a
           className="hero__announcement"
           target="_blank"
-          href="https://dwebcamp.org/videos/"
+          href="https://tix.dod.ngo/dwebcamp/dweb-eoy-2026/"
           dangerouslySetInnerHTML={{
             __html:
-              'DWeb Camp has passed, but you can now watch recorded videos of sessions!',
+              'DWeb End-of-Year Gathering - Dec. 17, 2026. Join us to meet old friends and new!',
           }}
           rel="noreferrer"
         />
