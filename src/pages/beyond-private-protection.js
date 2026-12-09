@@ -62,7 +62,7 @@ function Saplings2026Page() {
                 </p>
 
                 <p>
-                  At the online meetup, <strong>Protecting Free + Open Source Software in the Age of AI</strong>, Cheng pitched <a href="https://www.prosperous.software/en/possum">Project POSSUM</a> as a means of securing the open source software from AI-driven attacks. 
+                  At the online meetup, <a href="https://archive.org/details/dweb-meetup-dec-2026-video-1920x-1440/DWebMeetup-Dec2026-video-1920x1440.mp4">Protecting Free + Open Source Software in the Age of AI</a>, Cheng pitched <a href="https://www.prosperous.software/en/possum">Project POSSUM</a> as a means of securing the open source software from AI-driven attacks. 
                 </p>
 
                 <p>
