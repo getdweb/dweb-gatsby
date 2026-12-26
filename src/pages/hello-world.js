@@ -37,6 +37,13 @@ function HelloWorldPage() {
                   </li>
 
                   <li>
+                    <a href="https://decentpatterns.xyz/">Decentralization, off the shelf</a>
+                  </li>
+
+                  <li>
+                    <a href="https://blog.archive.org/2021/09/03/the-sacred-geometry-of-respect-trust-and-equity/">The Sacred Geometry of Respect, Trust, Equity</a>
+                  </li>
+                  <li>
                     <a href="//dweb.events" target="blank">
                       DWeb Events - Calendar of events from around the world
                     </a>
@@ -67,6 +74,15 @@ function HelloWorldPage() {
                       Support us on OpenCollective
                     </a>
                   </li>
+
+                  <li>Join our 40C3 <a href="https://matrix.to/#/#DWeb40C3:fsfe.org">Matrix chat</a></li>
+                  
+                  
+                  <li>
+                    Join our FOSDEM 2027 <a href="https://signal.group/#CjQKIPHCylXRbJ6nVXab3gACHURTcDzcdUCnapCXYJDsDcDDEhDoezM4u08jQQhp5yugdDUx">Signal chat</a>
+                  </li>
+
+                  
                 </ul>
                 {/* End content div */}
               </div>
